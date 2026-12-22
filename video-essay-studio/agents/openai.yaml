@@ -1,0 +1,5 @@
+interface:
+  display_name: "Video Essay Studio"
+  short_description: "Plan, sync and render cue-driven video essays"
+  default_prompt: "Use $video-essay-studio to turn my locked voiceover and assets into a cue sheet, Remotion preview, and FFmpeg deliverables."
+  brand_color: "#F59E0B"
